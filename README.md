@@ -13,7 +13,7 @@ Keeper RBI provides isolated browser sessions for accessing web applications. Th
 | Application | Script | What it does |
 | --- | --- | --- |
 | 3CX | [`3CX_with_submit`](scripts/3CX_with_submit) | Fills email and password and submits the login form. |
-| Check Point | [`CheckPoint`](scripts/CheckPoint) | Fills username and password and submits the login form. |
+| Check Point Firewall Local | [`CheckPoint Firewall Local`](scripts/CheckPoint) | Fills username and password and submits the login form. |
 | Cloudflare | [`Cloudflare`](scripts/Cloudflare) | Fills email and password; includes a challenge-related `cannot-submit` selector and hides the password input. |
 | Darktrace | [`Darktrace`](scripts/Darktrace) | Two-step configuration for credentials and a subsequent code field. |
 | Freshworks | [`Freshworks`](scripts/Freshworks) | Fills credentials and submits the login form. |
